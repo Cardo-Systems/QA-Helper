@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.7.6",
-  "installer_url": "https://github.com/Cardo-Systems/QA-Helper/releases/download/v1.7.6/QAHelper-Setup-1.7.6.exe",
-  "release_notes": "- More reliable updates\n- QA Helper checks for updates once a day even if it is never closed",
-  "min_version": "1.7.6"
+  "latest_version": "1.7.7",
+  "installer_url": "https://github.com/Cardo-Systems/QA-Helper/releases/download/v1.7.7/QAHelper-Setup-1.7.7.exe",
+  "release_notes": "- DMC tab now uses the same device engine as the other tabs and writes only what you changed\n- DMC private chat shows both members\n- DMC settings missing on the headset are no longer created: join a DMC group first",
+  "min_version": "0.2.0"
 }
