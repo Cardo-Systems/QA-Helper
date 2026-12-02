@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.7.7",
-  "installer_url": "https://github.com/Cardo-Systems/QA-Helper/releases/download/v1.7.7/QAHelper-Setup-1.7.7.exe",
-  "release_notes": "- DMC tab now uses the same device engine as the other tabs and writes only what you changed\n- DMC private chat shows both members\n- DMC settings missing on the headset are no longer created: join a DMC group first",
+  "latest_version": "1.7.8",
+  "installer_url": "https://github.com/Cardo-Systems/QA-Helper/releases/download/v1.7.8/QAHelper-Setup-1.7.8.exe",
+  "release_notes": "# New: IC pairing and Grouping alerts\r\npicture: alerts_banner.png\r\n- Know when someone in the office is IC pairing or grouping, before you start your own.\r\n- A banner shows at the top of your screen, over any program, until they're done.\r\n\r\n# Tell everyone when it's you\r\npicture: lock_buttons.png\r\n- Press Ctrl+Alt+I (IC pairing) or Ctrl+Alt+G (Grouping) from any program.\r\n- Or click the buttons at the top of QA Helper. Press again, or click Done, when you finish.\r\n! Want other keys? Change them in Settings (the ⚙ gear button).\r\n\r\n# QA Helper now lives in the tray\r\npicture: tray.png\r\n- Closing the window keeps QA Helper running next to the clock, so the alerts still reach you.\r\n- It starts with Windows. Click the tray icon to open it.\r\n\r\n# Turn it on: it's off until you do\r\npicture: settings.png\r\naction: settings | Open Settings\r\n- In Settings (the gear button), tick \"Turn on IC pairing and Grouping alerts\".\r\n- Add your nickname, so people know who it is.",
   "min_version": "0.2.0"
 }
