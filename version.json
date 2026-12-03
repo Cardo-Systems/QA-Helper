@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.7.8",
-  "installer_url": "https://github.com/Cardo-Systems/QA-Helper/releases/download/v1.7.8/QAHelper-Setup-1.7.8.exe",
-  "release_notes": "# New: IC pairing and Grouping alerts\r\npicture: alerts_banner.png\r\n- Know when someone in the office is IC pairing or grouping, before you start your own.\r\n- A banner shows at the top of your screen, over any program, until they're done.\r\n\r\n# Tell everyone when it's you\r\npicture: lock_buttons.png\r\n- Press Ctrl+Alt+I (IC pairing) or Ctrl+Alt+G (Grouping) from any program.\r\n- Or click the buttons at the top of QA Helper. Press again, or click Done, when you finish.\r\n! Want other keys? Change them in Settings (the ⚙ gear button).\r\n\r\n# QA Helper now lives in the tray\r\npicture: tray.png\r\n- Closing the window keeps QA Helper running next to the clock, so the alerts still reach you.\r\n- It starts with Windows. Click the tray icon to open it.\r\n\r\n# Turn it on: it's off until you do\r\npicture: settings.png\r\naction: settings | Open Settings\r\n- In Settings (the gear button), tick \"Turn on IC pairing and Grouping alerts\".\r\n- Add your nickname, so people know who it is.",
+  "latest_version": "1.7.9",
+  "installer_url": "https://github.com/Cardo-Systems/QA-Helper/releases/download/v1.7.9/QAHelper-Setup-1.7.9.exe",
+  "release_notes": "# Reset and Auto On/Off on the Device tab\npicture: device_reset_auto.png\n- Reset restarts the unit. It replaces Deactivate.\n- Auto On/Off turns the unit's automatic power on/off on or off.\n! Read Device Info first. Auto On/Off shows only on units that have it.\n\n# Smaller changes\n- XL units are now named Flow Lite.\n- PS keys tab: byte 2 of debug_conf now reads \"Keep powered in limbo (no auto power-down)\".\n- The Mute alerts button is gone for now.",
   "min_version": "0.2.0"
 }
